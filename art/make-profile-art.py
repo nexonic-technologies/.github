@@ -28,7 +28,6 @@ INK, INK2, INK3 = '#0B0D17', '#14123A', '#1E1150'
 INDIGO, VIOLET, ORANGE, CYAN, GREEN = '#4F46E5', '#8B5CF6', '#F97316', '#22D3EE', '#22C55E'
 WA = '#25D366'
 SOFT, FAINT = '#C7C2FF', '#8E8AB8'
-WHATSAPP_NUMBER = '+44 7575 474876'
 
 BASE_CSS = """
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
@@ -201,9 +200,10 @@ def button(kind):
     w, h = 300, 76
     spec = {
         'project': (ORANGE, '#fff', 'START A PROJECT', 'Get a free quote', 'M-9 4 L0 -9 L9 4 M0 -9 V10'),
-        'whatsapp': (WA, '#fff', 'CHAT ON WHATSAPP', WHATSAPP_NUMBER, None),
+        'whatsapp': (WA, '#fff', 'MESSAGE US DIRECTLY', 'Chat on WhatsApp', None),
         'join': (INDIGO, '#fff', 'JOIN THE COMMUNITY', 'Request an invite', 'M-9 0 H9 M0 -9 V9'),
         'website': ('#1F2240', '#fff', 'VISIT THE WEBSITE', 'nexonictechnologies.com', 'M-8 8 L8 -8 M-2 -8 H8 V2'),
+        'follow': ('#7C3AED', '#fff', 'NEW RELEASES IN YOUR FEED', 'Follow on GitHub', 'M-4 -10 A5 5 0 1 0 -4 0 A5 5 0 1 0 -4 -10 M-13 11 C-13 3 5 3 5 11 M10 -4 V4 M6 0 H14'),
     }[kind]
     bg, fg, small, big, icon = spec
     if kind == 'whatsapp':  # a plain chat bubble, not the WhatsApp logo
@@ -300,7 +300,7 @@ def main():
     (OUT / 'ribbon.svg').write_text(ribbon())
     (OUT / 'process.svg').write_text(process())
     (OUT / 'join.svg').write_text(join())
-    for k in ('project', 'whatsapp', 'join', 'website'):
+    for k in ('project', 'whatsapp', 'join', 'website', 'follow'):
         (OUT / f'button-{k}.svg').write_text(button(k))
     print('Wrote artwork to', OUT)
 

@@ -48,7 +48,9 @@ handle() {
   fi
   org -X POST "orgs/$ORG/invitations" -F invitee_id="$id" -f role=direct_member -F "team_ids[]=$team_id" >/dev/null
   sent_today=$((sent_today + 1))
-  reply "$n" "Welcome @$login! 🎉 Your invite is on its way. Accept it from your email or at https://github.com/orgs/$ORG/invitation, then you can show the Nexonic badge on your profile under *Organizations*."
+  reply "$n" "Welcome @$login! 🎉 Your invite is on its way. Accept it from your email or at https://github.com/orgs/$ORG/invitation, then you can show the Nexonic badge on your profile under *Organizations*.
+
+Tip: click **Follow** on https://github.com/$ORG so new releases show up in your GitHub feed."
   finish "$n" join-invited completed
 }
 

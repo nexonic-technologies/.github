@@ -4,7 +4,10 @@
 
 <p align="center">
   <a href="https://nexonictechnologies.com/contact/"><img src="button-project.svg" width="240" alt="Start a project: get a free quote"></a>
-  <a href="https://wa.me/447575474876?text=Hi%20Nexonic%2C%20I%20found%20you%20on%20GitHub."><img src="button-whatsapp.svg" width="240" alt="Chat on WhatsApp: +44 7575 474876"></a>
+  <a href="https://wa.me/447575474876?text=Hi%20Nexonic%2C%20I%20found%20you%20on%20GitHub."><img src="button-whatsapp.svg" width="240" alt="Chat on WhatsApp"></a>
+  <a href="https://github.com/nexonic-technologies"><img src="button-follow.svg" width="240" alt="Follow Nexonic on GitHub for new releases"></a>
+</p>
+<p align="center">
   <a href="https://github.com/nexonic-technologies/.github/issues/new?template=join.yml"><img src="button-join.svg" width="240" alt="Join the community: request an invite"></a>
   <a href="https://nexonictechnologies.com"><img src="button-website.svg" width="240" alt="Visit the website: nexonictechnologies.com"></a>
 </p>
@@ -106,14 +109,14 @@ nobody gets write access to the code by joining.
 
 Other ways to help, no invite needed:
 
-- **Follow** [nexonic-technologies](https://github.com/nexonic-technologies) to see new releases first.
+- **Follow** [nexonic-technologies](https://github.com/nexonic-technologies) (the Follow button at the top of this page) to see new releases in your GitHub feed.
 - **Star** the apps you like, such as [Nexonic Download Manager](https://github.com/nexonic-technologies/nexonic-download-manager), so more people find them.
 - **Contribute**: report a bug, suggest a feature or send a pull request on any of our repositories.
 
 ## Get in touch
 
 <p>
-  <a href="https://wa.me/447575474876?text=Hi%20Nexonic%2C%20I%20found%20you%20on%20GitHub."><img src="https://img.shields.io/badge/WhatsApp-+44_7575_474876-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp +44 7575 474876"></a>
+  <a href="https://wa.me/447575474876?text=Hi%20Nexonic%2C%20I%20found%20you%20on%20GitHub."><img src="https://img.shields.io/badge/Chat_on_WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="Chat on WhatsApp"></a>
   <a href="mailto:info@nexonictechnologies.com"><img src="https://img.shields.io/badge/Email-info@nexonictechnologies.com-4F46E5?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/company/nexonic-technologies/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/NexonicTechnologies"><img src="https://img.shields.io/badge/Facebook-0866FF?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
