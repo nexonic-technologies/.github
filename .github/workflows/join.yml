@@ -1,0 +1,35 @@
+name: Join requests
+
+# Invites people who ask to join through the "Join the Nexonic community" form. Only people who open the form
+# themselves are invited; nobody is invited without asking. Needs the secret ORG_INVITE_TOKEN: a fine-grained
+# token for the nexonic-technologies organization with "Members: Read and write".
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "17 */6 * * *"   # retry requests that waited for the daily limit
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+concurrency:
+  group: join-requests
+  cancel-in-progress: false
+
+jobs:
+  invite:
+    if: github.event_name != 'issues' || (github.event.issue.user.type == 'User' && startsWith(github.event.issue.title, 'Join request'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Invite
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ORG_TOKEN: ${{ secrets.ORG_INVITE_TOKEN }}
+          ORG: nexonic-technologies
+          TEAM: community
+          ISSUE: ${{ github.event.issue.number }}
+        run: bash .github/join/invite.sh

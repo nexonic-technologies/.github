@@ -1,0 +1,35 @@
+name: Join the Nexonic community
+description: Ask for an invite to the nexonic-technologies organization on GitHub.
+title: "Join request"
+labels: ["join-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for wanting to join! Submit this form and an invite is sent to your GitHub account within a few minutes.
+        Accept it from your email or at https://github.com/orgs/nexonic-technologies/invitation.
+        Members join the read-only **Community** team: you can read and discuss everything, and you get our member badge.
+  - type: dropdown
+    id: interest
+    attributes:
+      label: What interests you most?
+      options:
+        - Using the apps
+        - Contributing code
+        - Testing and reporting bugs
+        - Translations
+        - Design
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: Anything you'd like to tell us? (optional)
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Community rules
+      options:
+        - label: I'll be kind and respectful, and I won't post spam or ads.
+          required: true

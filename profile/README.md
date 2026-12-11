@@ -3,12 +3,13 @@
 </a>
 
 <p align="center">
-  <a href="https://nexonictechnologies.com"><img src="https://img.shields.io/badge/Website-nexonictechnologies.com-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://nexonictechnologies.com/contact/"><img src="https://img.shields.io/badge/Start_a_project-F97316?style=for-the-badge&logo=rocket&logoColor=white" alt="Start a project"></a>
-  <a href="https://wa.me/923350180189"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://nexonictechnologies.com/contact/"><img src="button-project.svg" width="240" alt="Start a project: get a free quote"></a>
+  <a href="https://wa.me/447575474876?text=Hi%20Nexonic%2C%20I%20found%20you%20on%20GitHub."><img src="button-whatsapp.svg" width="240" alt="Chat on WhatsApp: +44 7575 474876"></a>
+  <a href="https://github.com/nexonic-technologies/.github/issues/new?template=join.yml"><img src="button-join.svg" width="240" alt="Join the community: request an invite"></a>
+  <a href="https://nexonictechnologies.com"><img src="button-website.svg" width="240" alt="Visit the website: nexonictechnologies.com"></a>
 </p>
 
-<img src="ribbon.svg" width="100%" alt="Website design, SEO, Google and Meta ads, AI chatbots, e-commerce, social media, EdTech, open source">
+<img src="ribbon.svg" width="100%" alt="Website design, SEO, Google and Meta Ads, AI chatbots, e-commerce, social media, EdTech; free open-source apps">
 
 ## Free, open-source apps
 
@@ -78,9 +79,7 @@ We build software and give it away. No ads, no sign-up, no tracking.
 
 ## How we work
 
-| 1. Discover | 2. Design | 3. Build | 4. Grow |
-|---|---|---|---|
-| We learn your business, customers and goals. | We plan the pages and design the look. | We build it fast, secure and SEO-ready. | We launch, then keep improving rankings and leads. |
+<img src="process.svg" width="100%" alt="How we work: 1. Discover your business, customers and goals; 2. Design the pages and the look; 3. Build it fast, secure and SEO-ready; 4. Grow rankings, leads and sales">
 
 ## Built with
 
@@ -97,9 +96,24 @@ We build software and give it away. No ads, no sign-up, no tracking.
   <img src="https://img.shields.io/badge/Meta-0467DF?style=flat-square&logo=meta&logoColor=white" alt="Meta">
 </p>
 
+## Join the community
+
+<a href="https://github.com/nexonic-technologies/.github/issues/new?template=join.yml"><img src="join.svg" width="100%" alt="Build with us. Join the Nexonic community on GitHub: request an invite in one click."></a>
+
+Anyone with a GitHub account can join. Open the **[join form](https://github.com/nexonic-technologies/.github/issues/new?template=join.yml)**, tick the box and submit: an invite
+arrives within minutes, and our member badge then shows on your profile. Members can read and discuss everything here;
+nobody gets write access to the code by joining.
+
+Other ways to help, no invite needed:
+
+- **Follow** [nexonic-technologies](https://github.com/nexonic-technologies) to see new releases first.
+- **Star** the apps you like, such as [Nexonic Download Manager](https://github.com/nexonic-technologies/nexonic-download-manager), so more people find them.
+- **Contribute**: report a bug, suggest a feature or send a pull request on any of our repositories.
+
 ## Get in touch
 
 <p>
+  <a href="https://wa.me/447575474876?text=Hi%20Nexonic%2C%20I%20found%20you%20on%20GitHub."><img src="https://img.shields.io/badge/WhatsApp-+44_7575_474876-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp +44 7575 474876"></a>
   <a href="mailto:info@nexonictechnologies.com"><img src="https://img.shields.io/badge/Email-info@nexonictechnologies.com-4F46E5?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/company/nexonic-technologies/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/NexonicTechnologies"><img src="https://img.shields.io/badge/Facebook-0866FF?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
