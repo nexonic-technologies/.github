@@ -5,7 +5,11 @@ REPO="${GITHUB_REPOSITORY}"
 MIN_AGE_DAYS=14     # skip brand-new accounts (spam)
 DAILY_LIMIT=20      # GitHub limits how many invites an organization may send per day
 
-if [ -z "${ORG_TOKEN:-}" ]; then echo "ORG_INVITE_TOKEN is not set"; exit 1; fi
+if [ -z "${ORG_TOKEN:-}" ]; then
+  # No invite token yet: leave the requests open and skip quietly instead of failing every run.
+  echo "::warning::ORG_INVITE_TOKEN is not set. Add it under Settings > Secrets and variables > Actions to send invites."
+  exit 0
+fi
 org() { GH_TOKEN="$ORG_TOKEN" gh api "$@"; }
 
 for l in "join-request:6366F1" "join-invited:22C55E" "join-waiting:F97316" "join-declined:9CA3AF"; do
